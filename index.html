@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sidebar</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="sidebar" id="sidebar">
+  <div>
+    <div class="header">
+      <img src="https://i.pravatar.cc/100" alt="usuario">
+      <div class="info">
+        <strong>Ada Lovecode</strong><br>
+        Desarrolladora Web
+      </div>
+    </div>
+    <div class="menu">
+      <div class="menu-item active"><i class="fas fa-home"></i><span>Inicio</span></div>
+      <div class="menu-item"><i class="fas fa-chart-bar"></i><span>Ingresos</span></div>
+      <div class="menu-item"><i class="fas fa-bell"></i><span>Notificaciones</span></div>
+      <div class="menu-item"><i class="fas fa-chart-line"></i><span>Analíticas</span></div>
+      <div class="menu-item"><i class="fas fa-heart"></i><span>Favoritos</span></div>
+      <div class="menu-item"><i class="fas fa-wallet"></i><span>Billetera</span></div>
+    </div>
+  </div>
+  <div class="bottom">
+    <div class="menu-item"><i class="fas fa-sign-out-alt"></i><span>Cerrar sesión</span></div>
+    <div class="toggle-theme">
+      <i class="fas fa-moon"></i><span>Modo Oscuro</span>
+      <label class="switch">
+        <input type="checkbox" id="theme-toggle">
+      </label>
+    </div>
+    <div class="toggle-sidebar">
+      <i class="fas fa-angle-double-left" id="collapse-icon"></i><span>Colapsar</span>
+    </div>
+  </div>
+</div>
+
+<div class="main-content">
+  <div class="welcome-message">
+    <h1>Elige con valor</h1>
+    <p>"No son nuestras habilidades las que muestran lo que realmente somos… son nuestras elecciones. Cada día tomamos decisiones que nos definen, y aunque enfrentemos dificultades y desafíos, lo importante es actuar con valor, honestidad y compasión."</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
